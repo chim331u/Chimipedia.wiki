@@ -1,5 +1,8 @@
 # Run Docker container with local registry
 
+[Documentation](https://distribution.github.io/distribution/)
+
+
 ## Installation
 
 `docker run -d -p 5001:5000 --restart always --name registry registry:2`
