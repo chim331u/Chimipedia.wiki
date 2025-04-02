@@ -34,5 +34,5 @@ Open Docker Desktop and go to Settings. Click on "Docker Engine" to access the D
 "experimental": false,
 **"insecure-registries": [
     "192.168.1.5:5000"
-   ]`**
+   ]**
 }`
