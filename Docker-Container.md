@@ -27,3 +27,8 @@
 
 ### #History
 `docker image history mobywhale/concepts-build-image-demo`
+
+### #Publishing images
+Once you have an image built and tagged, you're ready to push it to a registry. To do so, use the [docker push]
+
+`docker push my-username/my-image`
