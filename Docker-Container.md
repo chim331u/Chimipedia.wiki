@@ -24,3 +24,6 @@
 `docker start <docker-id>`
 ### #stop a docker container by its id
 `docker stop <docker-id>`
+
+### #History
+`docker image history mobywhale/concepts-build-image-demo`
