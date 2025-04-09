@@ -8,7 +8,10 @@
 ## Some useful Docker Commands
 
 ### #Create a Docker Image
-`docker build -t <image-name>:<tag> . ` #-t = Tag / . = Dockerfile in current dir -  docker build -t YOUR_DOCKER_USERNAME/concepts-build-image-demo .
+`docker build -t <image-name>:<tag> . ` 
+
+#-t = Tag / . = Dockerfile in current dir -  docker build -t YOUR_DOCKER_USERNAME/concepts-build-image-demo .
+
 ### #show list of Docker Images
 `docker images` #-la = list all
 ### #remove the Docker Image by its id
