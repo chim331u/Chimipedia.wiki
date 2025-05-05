@@ -31,4 +31,8 @@
 ### #Publishing images
 Once you have an image built and tagged, you're ready to push it to a registry. To do so, use the [docker push]
 
-`docker push my-username/my-image`
+`docker login -u "my-username" -p "my-password" docker.io`
+
+`docker tag "image_name" "my-username"/"image_name":latest`
+
+`docker push "my-username"/"image_name":latest`
