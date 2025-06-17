@@ -68,7 +68,7 @@ This endpoint destroys the secret at the specified location for the given versio
 `Secret<EncryptionResponse> encryptionResponse = await _authenticatedVaultClient.V1.Secrets.Transit.EncryptAsync(keyName, encryptOptions);`
 `string firstCipherText = encryptionResponse.Data.BatchedResults.First().CipherText;`
 
-###Decrypt Method - Decrypt Single Item
+### Decrypt Method - Decrypt Single Item
 
 `var decryptOptions = new DecryptRequestOptions`
 `{`
