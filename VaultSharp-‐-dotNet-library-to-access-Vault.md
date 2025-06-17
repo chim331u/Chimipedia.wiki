@@ -51,3 +51,30 @@ This endpoint deletes the secret at the specified location.
 ### Destroy Secret
 This endpoint destroys the secret at the specified location for the given versions.
 `await vaultClient.V1.Secrets.KeyValue.V2.DestroySecretAsync(secretPath, new List<int> { 1, 2 });`
+
+## Encrypt/Decrypt Methods
+
+### Encrypt Method - Encrypt Single Item
+`var encryptOptions = new EncryptRequestOptions`
+`{`
+    `BatchedEncryptionItems = new List<EncryptionItem>`
+    `{`
+        `new EncryptionItem { Base64EncodedContext = encodedContext1, Base64EncodedPlainText = encodedPlainText1 },`
+        `new EncryptionItem { Base64EncodedContext = encodedContext2, Base64EncodedPlainText = encodedPlainText2 },`
+        `new EncryptionItem { Base64EncodedContext = encodedContext3, Base64EncodedPlainText = encodedPlainText3 },`
+    `}`
+`};`
+
+`Secret<EncryptionResponse> encryptionResponse = await _authenticatedVaultClient.V1.Secrets.Transit.EncryptAsync(keyName, encryptOptions);`
+`string firstCipherText = encryptionResponse.Data.BatchedResults.First().CipherText;`
+
+### ### Decrypt Method - Decrypt Single Item
+
+``var decryptOptions = new DecryptRequestOptions``
+``{``
+    ``CipherText = cipherText,``
+    ``Base64EncodedContext = encodedContext,``
+``};``
+
+``Secret<DecryptionResponse> decryptionResponse = await _authenticatedVaultClient.V1.Secrets.Transit.DecryptAsync(keyName, decryptOptions);``
+``string encodedPlainText = decryptionResponse.Data.Base64EncodedPlainText;``
