@@ -11,6 +11,28 @@
 `// any operations done using the vaultClient will use the`
 `// vault token/policies mapped to the username/password.`
 
+###Get Token:
+ 
+`...`    
+`var userPassAuthInfo = new UserPassAuthInfo`
+            `{`
+                `Username = username,`
+                `Password = password`
+            `};`
+
+            `try`
+            `{`
+                `var response = await vaultClient.V1.Auth.UserPass.LoginAsync(userPassAuthInfo);`
+                `return response.AuthInfo.ClientToken;`
+            `}`
+            `catch (Exception ex)`
+            `{`
+                `// Handle authentication errors`
+                `Console.WriteLine($"Authentication failed: {ex.Message}");`
+                `return null;`
+            `}`
+`...`
+
 ## Key Value Secrets Engine - V1
 ### Create/Update Secret
 This endpoint stores a secret at the specified location.
