@@ -12,8 +12,8 @@
 `// vault token/policies mapped to the username/password.`
 
 ###Get Token:
- 
-`...`    
+
+`...`
 `var userPassAuthInfo = new UserPassAuthInfo`
             `{`
                 `Username = username,`
