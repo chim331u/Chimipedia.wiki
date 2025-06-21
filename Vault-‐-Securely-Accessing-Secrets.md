@@ -5,3 +5,20 @@
 ++-dev-tls ??
 
 **TODO**: Complete the configuratution
+
+# Create Token
+### Change address
+From console:
+`export VAULT_ADDR="https://mydomain/vault:8200"`
+
+### Login with token:
+`vault login mytoken`
+
+### or with user/psw:
+`vault login -method=userpass username=my-username`
+
+### create token for a specific policy:
+`vault token create -policy=mypolicy`
+
+### or create user/psw for policy:
+`vault write auth/userpass/users/john password=123456 policies=secretspolicy`
