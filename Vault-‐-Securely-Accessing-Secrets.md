@@ -9,16 +9,16 @@
 # Create Token
 ### Change address
 From console:
-`export VAULT_ADDR="https://mydomain/vault:8200"`
+    export VAULT_ADDR="https://mydomain/vault:8200"
 
 ### Login with token:
-`vault login mytoken`
+    vault login mytoken
 
 ### or with user/psw:
-`vault login -method=userpass username=my-username`
+    vault login -method=userpass username=_my-username_
 
 ### create token for a specific policy:
-`vault token create -policy=mypolicy`
+    vault token create -policy=_mypolicy_
 
 ### or create user/psw for policy:
-`vault write auth/userpass/users/john password=123456 policies=secretspolicy`
+    vault write auth/userpass/users/_john _password=_123456 _policies=_mypolicy_
