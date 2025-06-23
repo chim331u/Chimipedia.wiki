@@ -3,35 +3,34 @@
 # Snippets
 
 ## Username and Password Auth Method
-`IAuthMethodInfo authMethod = new UserPassAuthMethodInfo(username, password);`
-`var vaultClientSettings = new VaultClientSettings("https://MY_VAULT_SERVER:8200", authMethod);`
-
-`IVaultClient vaultClient = new VaultClient(vaultClientSettings);`
-
-`// any operations done using the vaultClient will use the`
-`// vault token/policies mapped to the username/password.`
+    IAuthMethodInfo authMethod = new UserPassAuthMethodInfo(username, password);
+    var vaultClientSettings = new VaultClientSettings("https://MY_VAULT_SERVER:8200", authMethod);
+    
+    IVaultClient vaultClient = new VaultClient(vaultClientSettings);
+    
+    // any operations done using the vaultClient will use the vault token/policies mapped to the username/password.`
 
 ### Get Token:
 
-`...`    
-`var userPassAuthInfo = new UserPassAuthInfo`
-            `{`
-                `Username = username,`
-                `Password = password`
-            `};`
+    ...
+    var userPassAuthInfo = new UserPassAuthInfo
+    {
+        Username = username,
+        Password = password
+    };
 
-            `try`
-            `{`
-                `var response = await vaultClient.V1.Auth.UserPass.LoginAsync(userPassAuthInfo);`
-                `return response.AuthInfo.ClientToken;`
-            `}`
-            `catch (Exception ex)`
-            `{`
-                `// Handle authentication errors`
-                `Console.WriteLine($"Authentication failed: {ex.Message}");`
-                `return null;`
-            `}`
-`...`
+    try
+        {
+            var response = await vaultClient.V1.Auth.UserPass.LoginAsync(userPassAuthInfo);
+            return response.AuthInfo.ClientToken;
+        {
+            catch (Exception ex)
+        {
+            // Handle authentication errors
+            Console.WriteLine($"Authentication failed: {ex.Message}");
+            return null;
+        {
+    ...
 
 
 ## Key Value Secrets Engine - V1
