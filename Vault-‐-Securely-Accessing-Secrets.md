@@ -15,10 +15,10 @@ From console:
     vault login mytoken
 
 ### or with user/psw:
-    vault login -method=userpass username=_my-username_
+    vault login -method=userpass username=my-username
 
 ### create token for a specific policy:
-    vault token create -policy=_mypolicy_
+    vault token create -policy=mypolicy
 
 ### or create user/psw for policy:
-    vault write auth/userpass/users/_john _password=_123456 _policies=_mypolicy_
+    vault write auth/userpass/users/john password=123456 policies=mypolicy
