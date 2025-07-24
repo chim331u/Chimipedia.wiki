@@ -48,3 +48,17 @@ In this blog, I’ll show you how to manually map objects from one class to anot
         Console.WriteLine($"Name: {userDto.Name}, Email: {userDto.Email}");
         ... omitted for brevity
 
+### Map a collection 
+
+        ... omitted for brevity
+        var user = new User
+        {
+            Id = 1,
+            FullName = "Osama Haider",
+            Email = "osama@example.com"
+        };
+
+        ICollection<UserDto> userDtoList = user.select(x=> Mapper.MapToDto(x))-ToList();
+
+        Console.WriteLine($"Count = {userDtoList.Count.}");
+        ... omitted for brevity
