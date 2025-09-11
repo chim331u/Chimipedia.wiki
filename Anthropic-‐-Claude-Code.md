@@ -1,0 +1,18 @@
+Esperience from Anthropic teams:
+
+https://www-cdn.anthropic.com/58284b19e702b49db9302d5b6f135ad8871e7658.pdf
+
+## Summary Table
+
+| Team / Dipartimento            | Casi d’Uso Principali                                                                 | Impatti Chiave                                                                 | Lezioni / Consigli Importanti                                                  |
+|-------------------------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
+| **Data Infrastructure**       | Automazione task dati, debug Kubernetes, workflow per non tecnici, onboarding         | Risoluzione più veloce dei problemi, autosufficienza dei team, onboarding più rapido | Documentazione chiara; uso di server sicuri; sessioni condivise                 |
+| **Product Development**       | Prototipazione rapida, test automatici, bug fixes, esplorazione del codebase         | Velocità aumentata, qualità migliorata, risparmio nel lavoro ripetitivo         | Loop auto-verificanti; distinguere compiti critici da non; prompt molto precisi |
+| **Security Engineering**      | Revisione infrastrutture (Terraform), debug stack trace, runbooks, TDD                | Miglioramento della sicurezza, ridotto tempo incidenti/revisioni, maggiore collaborazione | Comandi personalizzati; lasciare autonomia controllata; sintesi documenti       |
+| **Inference**                 | Generazione test, comprensione architetturale, spiegazioni ML, traduzione codice     | Apprendimento accelerato, riduzione barriere tecniche, copertura test migliore   | Verificare knowledge base; dare istruzioni specifiche; fiducia progressiva      |
+| **Data Science & Visualizzazione** | Dashboard visive, refactoring, tool persistenti, delega in linguaggi non noti        | 2-4× risparmio tempo, strumenti utili e riutilizzabili, decisioni più data-driven | Salvare stato; interrompere se diventa complesso; semplificare quando serve     |
+| **API Knowledge / API Team**  | Pianificazione, debugging in codice sconosciuto, riduzione overhead di contesto      | Maggiore fiducia, onboarding più veloce, meno attrito nel lavoro quotidiano     | Iterazione; iniziare con poco; lasciar guidare Claude progressivamente          |
+| **Growth Marketing**          | Automazione creativa annunci, plugin, analisi campagne, esperimenti controllati      | Output creativo molto maggiore, tempo liberato per strategia, ROI migliore       | Identificare task ripetitivi; suddividere in sub-agenti; progettare prompt bene |
+| **Product Design**            | Prototipi da mockup, pulizia front-end, collaborazione tra design e engineering       | Tempi tra design e implementazione ridotti, migliori risultati visivi, empowerment per non-tecnici | Aiuto iniziale per setup; memory file; uso immagini/screenshot                 |
+| **RL Engineering**            | Sviluppo di feature piccole-medie, test, debugging, call stack exploration           | Documentazione più veloce, possibilità di sperimentare, risparmio su task ripetitivi | Workflow con checkpoint; prompt “one-shot” vs cooperativo; personalizzazione     |
+| **Legal**                     | Prototipazione, automazione flussi, tool interni, accessibilità                     | Maggiore efficienza, coordinamento migliore, validazione rapida di idee legali   | Pianificare prima; iterare; visualizzare; integrare compliance/security tôt     |
