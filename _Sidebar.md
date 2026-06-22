@@ -9,3 +9,7 @@
 ### 🛡️ DevOps & Security
 * [[Secret.json|https://github.com/chim331u/Chimipedia/wiki/Secret.json]]
 * [[dotNet Maui safe area|https://github.com/chim331u/Chimipedia/wiki/net10-Maui-SafeArea]]
+
+### 🤖 AI
+* [[xxx|yyy]]
+* [[xxx|yyy]]
