@@ -1,10 +1,11 @@
 ### 🔍 Navigazione
 * [[🏠 Home|Home]]
 
-### 💻 Sviluppo
-* [[Setup Ambiente|Setup-Ambiente]]
-* [[Architettura API|Architettura-API]]
+### 💻 Docker & Containers
+* [[Docker Container|https://github.com/chim331u/Chimipedia/wiki/Docker-Container]]
+* [[Dockerfile|https://github.com/chim331u/Chimipedia/wiki/Dockerfile]]
+* [[Docker local Registry|https://github.com/chim331u/Chimipedia/wiki/Registry-%E2%80%90-Docker-local-repository]]
 
 ### 🛡️ DevOps & Security
-* [[Sicurezza & Token|Sicurezza]]
-* [[CI/CD Pipeline|Pipeline-Deployment]]
+* [[Secret.json|https://github.com/chim331u/Chimipedia/wiki/Secret.json]]
+* [[dotNet Maui safe area|https://github.com/chim331u/Chimipedia/wiki/net10-Maui-SafeArea]]
