@@ -105,3 +105,4 @@ Utilizza questi comandi per interagire con specifiche funzionalità dell'app o t
 *   **Permesso negato:** Controlla sullo schermo del Pixel se appare una richiesta di autorizzazione per il debug USB e clicca su "Consenti sempre".
 *   **Errore di permessi su gradlew:** Se ricevi "Permission denied", esegui `chmod +x gradlew` nella cartella del progetto.
 *   **Connessione instabile:** Se la connessione Wi-Fi cade spesso, prova a usare una banda 2.4GHz più stabile o controlla che il router non abbia filtri per i dispositivi multipli.
+*   **Versione incompatibile:** Se si vuole installare una versione da play store, ma e' presente sul dispositivo una versione debug, eseguire il comando:  adb uninstall com.chim.amuleremotegui
